@@ -9,6 +9,10 @@ for egg in eggs:
 ```
 也许你认为结果是0，5，10.  
 实际上是10，10，10.  
-what happened?当执行for循环时，eggs中的列表解析运行for i in range(3)时引用了变量i，运行结束后(i=2）lambda函数才引用i。在运行嵌套函数的时候才会查找i的值，匿名函数并不是立即引用i,所以称为延迟绑定。
+what happened?
+
+简单来说，**lambda是匿名函数，lambda还没动，for i就结束了**
+
+当执行for循环时，eggs中的列表解析运行for i in range(3)时引用了变量i，运行结束后(i=2）lambda函数才引用i。在运行嵌套函数的时候才会查找i的值，匿名函数并不是立即引用i,所以称为延迟绑定。
 
 详细可搜索闭包相关
